@@ -1,0 +1,21 @@
+﻿order_id,order_date,customer_id,customer_name,city,category,product_name,quantity,unit_price,discount_pct,total_sales,order_type
+1001,05-01-2026,C01,Arjun Kumar ,Chennai,Electronics,Wireless Mouse,2,800,10,1440,Standard
+1002,08-01-2026,C02,Priya Sharma,Bangalore,Clothing,Cotton T-Shirt,3,500,0,1500,Standard
+1003,12-01-2026,C03,Karthik Raja,Chennai,Groceries,Basmati Rice 5kg,5,650,5,3087.5,High Value
+1004,15-01-2026,C04,Ananya Nair,Mumbai,Electronics,Bluetooth Speaker,1,2500,15,2125,Standard
+1005,02-02-2026,C05,Vikram Singh,Delhi,Furniture,Office Chair,1,6000,10,5400,High Value
+1006,10-02-2026,C01,Arjun Kumar,Chennai,Clothing,Denim Jeans,2,1500,5,2850,Standard
+1007,14-02-2026,C06,Deepa Menon,Bangalore,Groceries,Olive Oil 1L,4,900,0,3600,High Value
+1008,20-02-2026,C07,Rahul Verma,Hyderabad,Electronics,USB-C Hub,2,1200,10,2160,Standard
+1009,03-03-2026,C08,Sneha Reddy,Hyderabad,Furniture,Study Table,1,4500,5,4275,High Value
+1010,11-03-2026,C02,Priya Sharma,Bangalore,Electronics,Mechanical Keyboard,1,3500,10,3150,High Value
+1011,18-03-2026,C09,Suresh Babu,Chennai,Groceries,Almonds 1kg,3,850,0,2550,Standard
+1012,25-03-2026,C10,Meera Iyer,Mumbai,Clothing,Running Shoes,1,2800,20,2240,Standard
+1013,04-04-2026,C03,Karthik Raja,Chennai,Electronics,Smart Watch,1,4000,15,3400,High Value
+1014,12-04-2026,C11,Rohan Das,Delhi,Groceries,Organic Honey 500g,6,400,5,2280,Standard
+1015,19-04-2026,C05,Vikram Singh,Delhi,Electronics,Webcam HD,2,1800,10,3240,High Value
+1016,01-05-2026,C12,Kavitha S,Chennai,Furniture,Bookshelf,1,3200,0,3200,High Value
+1017,09-05-2026,C06,Deepa Menon,Bangalore,Clothing,Winter Jacket,1,3000,25,2250,Standard
+1018,16-05-2026,C08,Sneha Reddy,Hyderabad,Groceries,Green Tea Pack,5,300,0,1500,Standard
+1019,24-05-2026,C10,Meera Iyer,Mumbai,Electronics,Power Bank 20000mAh,2,1600,10,2880,Standard
+1020,30-05-2026,C01,Arjun Kumar,Chennai,Groceries,Coffee Powder 500g,4,450,5,1710,Standard
